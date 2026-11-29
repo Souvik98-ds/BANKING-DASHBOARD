@@ -1,5 +1,8 @@
 🏦 Banking Dashboard – Power BI
 
+<img width="1304" height="732" alt="PAGE 1 e" src="https://github.com/user-attachments/assets/bf2ffa58-bd53-43c9-8001-458030a18da8" />
+
+
 An interactive Banking Analytics Dashboard built using Microsoft Power BI to analyze customer relationships, banking products, loans, deposits, and financial performance. The dashboard transforms banking data into meaningful visual insights, helping users understand customer behavior and monitor key banking metrics.
 
 📌 Project Overview
